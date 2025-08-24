@@ -1,0 +1,9 @@
+# damage_ava000_1 Animation Data
+# Total Frames: 16
+# FPS: 24.0
+# Duration: 0.67s
+
+{
+  "bones": {},
+  "slots": {}
+}

@@ -1,0 +1,9 @@
+# attack_b_ava000_1 Animation Data
+# Total Frames: 108
+# FPS: 24.0
+# Duration: 4.50s
+
+{
+  "bones": {},
+  "slots": {}
+}

@@ -1,0 +1,307 @@
+{
+  "skeleton": {
+    "hash": "ava000_1_generated",
+    "spine": "4.0.00",
+    "x": -150,
+    "y": -150,
+    "width": 300,
+    "height": 300,
+    "images": "./images/",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "ava0001arleft",
+      "parent": "root"
+    },
+    {
+      "name": "ava0001arlefthand",
+      "parent": "root"
+    },
+    {
+      "name": "ava0001arright",
+      "parent": "root"
+    },
+    {
+      "name": "ava0001arrighthand",
+      "parent": "root"
+    },
+    {
+      "name": "ava0001bobody",
+      "parent": "root"
+    },
+    {
+      "name": "ava0001faface",
+      "parent": "root"
+    },
+    {
+      "name": "ava0001faface2",
+      "parent": "root"
+    },
+    {
+      "name": "ava0001faface4",
+      "parent": "root"
+    },
+    {
+      "name": "ava0001leleft",
+      "parent": "root"
+    },
+    {
+      "name": "ava0001leleftankle",
+      "parent": "root"
+    },
+    {
+      "name": "ava0001leright",
+      "parent": "root"
+    },
+    {
+      "name": "ava0001lerightankle",
+      "parent": "root"
+    },
+    {
+      "name": "ava0001wpleft",
+      "parent": "root"
+    },
+    {
+      "name": "ava0001wpright",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "ava0001arleft",
+      "bone": "ava0001arleft",
+      "attachment": "ava0001arleft"
+    },
+    {
+      "name": "ava0001arlefthand",
+      "bone": "ava0001arlefthand",
+      "attachment": "ava0001arlefthand"
+    },
+    {
+      "name": "ava0001arright",
+      "bone": "ava0001arright",
+      "attachment": "ava0001arright"
+    },
+    {
+      "name": "ava0001arrighthand",
+      "bone": "ava0001arrighthand",
+      "attachment": "ava0001arrighthand"
+    },
+    {
+      "name": "ava0001bobody",
+      "bone": "ava0001bobody",
+      "attachment": "ava0001bobody"
+    },
+    {
+      "name": "ava0001faface",
+      "bone": "ava0001faface",
+      "attachment": "ava0001faface"
+    },
+    {
+      "name": "ava0001faface2",
+      "bone": "ava0001faface2",
+      "attachment": "ava0001faface2"
+    },
+    {
+      "name": "ava0001faface4",
+      "bone": "ava0001faface4",
+      "attachment": "ava0001faface4"
+    },
+    {
+      "name": "ava0001leleft",
+      "bone": "ava0001leleft",
+      "attachment": "ava0001leleft"
+    },
+    {
+      "name": "ava0001leleftankle",
+      "bone": "ava0001leleftankle",
+      "attachment": "ava0001leleftankle"
+    },
+    {
+      "name": "ava0001leright",
+      "bone": "ava0001leright",
+      "attachment": "ava0001leright"
+    },
+    {
+      "name": "ava0001lerightankle",
+      "bone": "ava0001lerightankle",
+      "attachment": "ava0001lerightankle"
+    },
+    {
+      "name": "ava0001wpleft",
+      "bone": "ava0001wpleft",
+      "attachment": "ava0001wpleft"
+    },
+    {
+      "name": "ava0001wpright",
+      "bone": "ava0001wpright",
+      "attachment": "ava0001wpright"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "ava0001arleft": {
+          "ava0001arleft": {
+            "type": "region",
+            "name": "ava0001arleft",
+            "path": "images\\ava000_1_ar_left.png",
+            "x": 7,
+            "y": -2,
+            "width": 56,
+            "height": 64
+          }
+        },
+        "ava0001arlefthand": {
+          "ava0001arlefthand": {
+            "type": "region",
+            "name": "ava0001arlefthand",
+            "path": "images\\ava000_1_ar_left_hand.png",
+            "x": -1,
+            "y": -2,
+            "width": 44,
+            "height": 56
+          }
+        },
+        "ava0001arright": {
+          "ava0001arright": {
+            "type": "region",
+            "name": "ava0001arright",
+            "path": "images\\ava000_1_ar_right.png",
+            "x": -8,
+            "y": 0,
+            "width": 52,
+            "height": 64
+          }
+        },
+        "ava0001arrighthand": {
+          "ava0001arrighthand": {
+            "type": "region",
+            "name": "ava0001arrighthand",
+            "path": "images\\ava000_1_ar_right_hand.png",
+            "x": -2,
+            "y": -2,
+            "width": 44,
+            "height": 68
+          }
+        },
+        "ava0001bobody": {
+          "ava0001bobody": {
+            "type": "region",
+            "name": "ava0001bobody",
+            "path": "images\\ava000_1_bo_body.png",
+            "x": -1,
+            "y": 1,
+            "width": 84,
+            "height": 120
+          }
+        },
+        "ava0001faface": {
+          "ava0001faface": {
+            "type": "region",
+            "name": "ava0001faface",
+            "path": "images\\ava000_1_fa_face.png",
+            "x": -5,
+            "y": -1,
+            "width": 156,
+            "height": 156
+          }
+        },
+        "ava0001faface2": {
+          "ava0001faface2": {
+            "type": "region",
+            "name": "ava0001faface2",
+            "path": "images\\ava000_1_fa_face2.png",
+            "x": -5,
+            "y": -1,
+            "width": 156,
+            "height": 156
+          }
+        },
+        "ava0001faface4": {
+          "ava0001faface4": {
+            "type": "region",
+            "name": "ava0001faface4",
+            "path": "images\\ava000_1_fa_face4.png",
+            "x": -5,
+            "y": -1,
+            "width": 156,
+            "height": 156
+          }
+        },
+        "ava0001leleft": {
+          "ava0001leleft": {
+            "type": "region",
+            "name": "ava0001leleft",
+            "path": "images\\ava000_1_le_left.png",
+            "x": 4,
+            "y": 0,
+            "width": 48,
+            "height": 76
+          }
+        },
+        "ava0001leleftankle": {
+          "ava0001leleftankle": {
+            "type": "region",
+            "name": "ava0001leleftankle",
+            "path": "images\\ava000_1_le_left_ankle.png",
+            "x": 0,
+            "y": 0,
+            "width": 48,
+            "height": 64
+          }
+        },
+        "ava0001leright": {
+          "ava0001leright": {
+            "type": "region",
+            "name": "ava0001leright",
+            "path": "images\\ava000_1_le_right.png",
+            "x": -4,
+            "y": 0,
+            "width": 52,
+            "height": 76
+          }
+        },
+        "ava0001lerightankle": {
+          "ava0001lerightankle": {
+            "type": "region",
+            "name": "ava0001lerightankle",
+            "path": "images\\ava000_1_le_right_ankle.png",
+            "x": 0,
+            "y": 0,
+            "width": 48,
+            "height": 64
+          }
+        },
+        "ava0001wpleft": {
+          "ava0001wpleft": {
+            "type": "region",
+            "name": "ava0001wpleft",
+            "path": "images\\ava000_1_wp_left.png",
+            "x": -1,
+            "y": -1,
+            "width": 52,
+            "height": 148
+          }
+        },
+        "ava0001wpright": {
+          "ava0001wpright": {
+            "type": "region",
+            "name": "ava0001wpright",
+            "path": "images\\ava000_1_wp_right.png",
+            "x": -1,
+            "y": 2,
+            "width": 84,
+            "height": 116
+          }
+        }
+      }
+    }
+  ],
+  "animations": {}
+}

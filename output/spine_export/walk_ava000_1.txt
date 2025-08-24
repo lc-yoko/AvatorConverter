@@ -1,0 +1,9 @@
+# walk_ava000_1 Animation Data
+# Total Frames: 20
+# FPS: 24.0
+# Duration: 0.83s
+
+{
+  "bones": {},
+  "slots": {}
+}
